@@ -13,10 +13,12 @@ A responsive, accessible profile card component built with semantic HTML, CSS, a
 - ✅ **Performance** - Optimized and lightweight
 
 ## Project Structure
+```
 ├── index.html # Main HTML file
 ├── style.css # All CSS styles
 ├── script.js # JavaScript functionality
 └── README.md # This file
+```
 
 
 ## Setup Instructions
