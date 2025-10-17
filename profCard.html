@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-testid="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oga Gospel Oligwu - Profile Card</title>
+    <meta name="description" content="Profile card for Oga Gospel Oligwu - Full Stack Developer">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body data-testid="page-body">
+    <main class="container" data-testid="main-content">
+        <section class="profile-card" data-testid="profile-card">
+            <!-- Profile Header -->
+            <header class="profile-header" data-testid="profile-header">
+                <div class="avatar-container" data-testid="avatar-container">
+                    <img 
+                        src="profile.jpg" 
+                        alt="Oga Gospel Oligwu" 
+                        class="avatar"
+                        data-testid="profile-avatar"
+                        onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZGRkIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtc2l6ZT0iMTgiIGZpbGw9IiM5OTkiIGR5PSIuM2VtIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5PRzwvdGV4dD48L3N2Zz4='"
+                    >
+                </div>
+                <h1 class="profile-name" data-testid="profile-name">Oga Gospel Oligwu</h1>
+                <p class="profile-title" data-testid="profile-title">Full Stack Developer</p>
+            </header>
+
+            <!-- Profile Details -->
+            <div class="profile-details" data-testid="profile-details">
+                <div class="detail-item" data-testid="email-item">
+                    <span class="detail-label">Email:</span>
+                    <span class="detail-value" data-testid="email-value">ogagospel9@gmail.com</span>
+                </div>
+                
+                <div class="detail-item" data-testid="stack-item">
+                    <span class="detail-label">Stack:</span>
+                    <span class="detail-value" data-testid="stack-value">MERN (MongoDB, Express.js, React, Node.js)</span>
+                </div>
+                
+                <div class="detail-item" data-testid="github-item">
+                    <span class="detail-label">GitHub:</span>
+                    <a href="https://github.com/Devstein1365" 
+                       class="detail-value link" 
+                       data-testid="github-link"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        github.com/Devstein1365
+                    </a>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="skills-section" data-testid="skills-section">
+                <h2 class="skills-title" data-testid="skills-title">Technical Skills</h2>
+                <div class="skills-container" data-testid="skills-container">
+                    <span class="skill-tag" data-testid="skill-1">JavaScript</span>
+                    <span class="skill-tag" data-testid="skill-2">Node.js</span>
+                    <span class="skill-tag" data-testid="skill-3">Express.js</span>
+                    <span class="skill-tag" data-testid="skill-4">MongoDB</span>
+                    <span class="skill-tag" data-testid="skill-5">React</span>
+                    <span class="skill-tag" data-testid="skill-6">HTML/CSS</span>
+                    <span class="skill-tag" data-testid="skill-7">REST APIs</span>
+                    <span class="skill-tag" data-testid="skill-8">Postman</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons" data-testid="action-buttons">
+                <button class="btn btn-primary" data-testid="contact-btn" onclick="handleContact()">
+                    Contact Me
+                </button>
+                <button class="btn btn-secondary" data-testid="projects-btn" onclick="viewProjects()">
+                    View Projects
+                </button>
+            </div>
+
+            <!-- Dynamic Content Section -->
+            <div class="dynamic-section" data-testid="dynamic-section">
+                <h3 class="dynamic-title" data-testid="dynamic-title">Current Focus</h3>
+                <p class="dynamic-content" data-testid="dynamic-content">
+                    Currently enhancing backend development skills and exploring API testing with Thunder Client.
+                </p>
+                <button class="btn btn-outline" data-testid="toggle-btn" onclick="toggleFocus()">
+                    Show More
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" data-testid="toast-notification" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
